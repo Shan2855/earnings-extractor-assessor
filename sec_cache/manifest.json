@@ -1,116 +1,123 @@
 {
-  "fetched_at": "2026-12-06T10:44:53+08:00",
+  "fetched_at": "2026-12-07T10:28:33+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-21",
-    "end": "2026-12-05",
+    "start": "2026-11-22",
+    "end": "2026-12-06",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 14,
-  "answered": 14,
+  "requests": 15,
+  "answered": 15,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-21&enddt=2026-12-05",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-22&enddt=2026-12-06",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 553 ms"
+      "detail": "HTTP 200, 59 KB in 122 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-21&enddt=2026-12-05&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-22&enddt=2026-12-06&from=100",
       "ok": true,
-      "detail": "HTTP 200, 43 KB in 122 ms"
+      "detail": "HTTP 200, 43 KB in 37 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 191 ms"
+      "detail": "HTTP 200, 148 KB in 88 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 133 ms"
+      "detail": "HTTP 200, 156 KB in 61 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 64 ms"
+      "detail": "HTTP 200, 153 KB in 42 ms"
     },
     {
-      "name": "Titan Machinery Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1409171/000162828026075606/index.json",
+      "name": "COPART INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 130 ms"
+      "detail": "HTTP 200, 1 KB in 85 ms"
     },
     {
-      "name": "Titan Machinery Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1409171/000162828026075606/afy27q3ex991earningsrelease.htm",
+      "name": "COPART INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/cprt-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 269 KB in 126 ms"
+      "detail": "HTTP 200, 575 KB in 112 ms"
     },
     {
-      "name": "Guidewire Software, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/index.json",
+      "name": "COOPER COMPANIES, INC. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 100 ms"
+      "detail": "HTTP 200, 1 KB in 41 ms"
     },
     {
-      "name": "Guidewire Software, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/gwreex991earningsrelease10.htm",
+      "name": "COOPER COMPANIES, INC. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/0001628280-26-077124-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 289 KB in 164 ms"
+      "detail": "HTTP 200, 10 KB in 97 ms"
+    },
+    {
+      "name": "COOPER COMPANIES, INC. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/cooperq42026pressrelease.htm",
+      "ok": true,
+      "detail": "HTTP 200, 283 KB in 45 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 119 ms"
+      "detail": "HTTP 200, 3,175 KB in 67 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 204 ms"
+      "detail": "HTTP 200, 4,447 KB in 81 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 184 ms"
+      "detail": "HTTP 200, 2,745 KB in 52 ms"
     },
     {
-      "name": "Titan Machinery Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001409171.json",
+      "name": "COPART INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000900075.json",
       "ok": true,
-      "detail": "HTTP 200, 3,083 KB in 288 ms"
+      "detail": "HTTP 200, 3,430 KB in 820 ms"
     },
     {
-      "name": "Guidewire Software, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001528396.json",
+      "name": "COOPER COMPANIES, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000711404.json",
       "ok": true,
-      "detail": "HTTP 200, 3,582 KB in 326 ms"
+      "detail": "HTTP 200, 3,727 KB in 473 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000711404.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000900075.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001409171.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001528396.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_1409171_000162828026075606_afy27q3ex991earningsrelease.htm",
-    "www.sec.gov_Archives_edgar_data_1409171_000162828026075606_index.json",
-    "www.sec.gov_Archives_edgar_data_1528396_000152839626000080_gwreex991earningsrelease10.htm",
-    "www.sec.gov_Archives_edgar_data_1528396_000152839626000080_index.json"
+    "www.sec.gov_Archives_edgar_data_711404_000162828026077124_0001628280-26-077124-index.htm",
+    "www.sec.gov_Archives_edgar_data_711404_000162828026077124_cooperq42026pressrelease.htm",
+    "www.sec.gov_Archives_edgar_data_711404_000162828026077124_index.json",
+    "www.sec.gov_Archives_edgar_data_900075_000119312526482831_cprt-ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_900075_000119312526482831_index.json"
   ]
 }
