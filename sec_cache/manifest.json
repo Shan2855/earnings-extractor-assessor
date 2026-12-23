@@ -1,115 +1,116 @@
 {
-  "fetched_at": "2026-12-22T10:52:11+08:00",
+  "fetched_at": "2026-12-23T09:18:08+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-07",
-    "end": "2026-12-21",
+    "start": "2026-12-08",
+    "end": "2026-12-22",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
   "requests": 14,
-  "answered": 13,
+  "answered": 14,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-07&enddt=2026-12-21",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-08&enddt=2026-12-22",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 170 ms"
+      "detail": "HTTP 200, 59 KB in 199 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-07&enddt=2026-12-21&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-08&enddt=2026-12-22&from=100",
       "ok": true,
-      "detail": "HTTP 200, 45 KB in 112 ms"
+      "detail": "HTTP 200, 46 KB in 187 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 127 ms"
+      "detail": "HTTP 200, 148 KB in 218 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 137 ms"
+      "detail": "HTTP 200, 156 KB in 212 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 170 ms"
+      "detail": "HTTP 200, 153 KB in 204 ms"
     },
     {
-      "name": "CSP INC /MA/ filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/index.json",
+      "name": "Vera Bradley, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1495320/000162828026078294/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 112 ms"
+      "detail": "HTTP 200, 2 KB in 75 ms"
     },
     {
-      "name": "CSP INC /MA/ press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/cspi-ex99d1.htm",
+      "name": "Vera Bradley, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1495320/000162828026078294/ex-99120261031.htm",
       "ok": true,
-      "detail": "HTTP 200, 118 KB in 101 ms"
+      "detail": "HTTP 200, 292 KB in 81 ms"
     },
     {
-      "name": "MESA ROYALTY TRUST/TX filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/313364/000110465926139113/index.json",
+      "name": "Barnes & Noble Education, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1634117/000163411726000124/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 88 ms"
+      "detail": "HTTP 200, 2 KB in 67 ms"
     },
     {
-      "name": "MESA ROYALTY TRUST/TX press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/313364/000110465926139113/tm2632275d1_ex99-1.htm",
+      "name": "Barnes & Noble Education, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1634117/000163411726000124/exhibit991-fy27ytdq2earnin.htm",
       "ok": true,
-      "detail": "HTTP 200, 7 KB in 95 ms"
+      "detail": "HTTP 200, 47 KB in 89 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 189 ms"
+      "detail": "HTTP 200, 3,175 KB in 337 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 203 ms"
+      "detail": "HTTP 200, 4,447 KB in 325 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 196 ms"
+      "detail": "HTTP 200, 2,745 KB in 319 ms"
     },
     {
-      "name": "CSP INC /MA/ company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000356037.json",
+      "name": "Vera Bradley, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001495320.json",
       "ok": true,
-      "detail": "HTTP 200, 3,029 KB in 530 ms"
+      "detail": "HTTP 200, 2,649 KB in 456 ms"
     },
     {
-      "name": "MESA ROYALTY TRUST/TX company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000313364.json",
-      "ok": false,
-      "detail": "HTTP 404 from data.sec.gov: the address was not found"
+      "name": "Barnes & Noble Education, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001634117.json",
+      "ok": true,
+      "detail": "HTTP 200, 2,436 KB in 799 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000356037.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001495320.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001634117.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_313364_000110465926139113_index.json",
-    "www.sec.gov_Archives_edgar_data_313364_000110465926139113_tm2632275d1_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_356037_000110465926139197_cspi-ex99d1.htm",
-    "www.sec.gov_Archives_edgar_data_356037_000110465926139197_index.json"
+    "www.sec.gov_Archives_edgar_data_1495320_000162828026078294_ex-99120261031.htm",
+    "www.sec.gov_Archives_edgar_data_1495320_000162828026078294_index.json",
+    "www.sec.gov_Archives_edgar_data_1634117_000163411726000124_exhibit991-fy27ytdq2earnin.htm",
+    "www.sec.gov_Archives_edgar_data_1634117_000163411726000124_index.json"
   ]
 }
